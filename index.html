@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #40e0d0, #7fffd4, #00ced1);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 25px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      color: white;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .quote {
+      font-size: 1rem;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .emoji {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      border: 4px solid rgba(255,255,255,0.4);
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .floating {
+      position: absolute;
+      font-size: 2rem;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.7;
+    }
+
+    .f1 { top: 10%; left: 8%; }
+    .f2 { top: 20%; right: 10%; animation-delay: 2s; }
+    .f3 { bottom: 15%; left: 15%; animation-delay: 1s; }
+    .f4 { bottom: 10%; right: 12%; animation-delay: 3s; }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="floating f1">🎉</div>
+  <div class="floating f2">🎂</div>
+  <div class="floating f3">✨</div>
+  <div class="floating f4">🎈</div>
+
+  <div class="container">
+
+    <h1>Happy Birthday 💖</h1>
+
+    <div class="quote">
+      Wishing you endless smiles, happiness, love, and unforgettable memories on your special day.
+    </div>
+
+    <div class="emoji">🎂🎁✨🎉</div>
+
+    <video controls autoplay>
+      <source src="Happyyy (1).mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+
+    <div class="footer">
+      Made with love 💕
+    </div>
+
+  </div>
+
+</body>
+</html>
